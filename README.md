@@ -107,6 +107,22 @@ totalScore = interestScore + profileScore + freshnessScore + adaptationScore + d
 
 ---
 
+## Скриншоты основных экранов
+
+### Главный экран (desktop: профиль, календарь привычек и живые RSS 9/9)
+![Главный экран](docs/screenshots/01-desktop-main.png)
+
+### Адаптация ленты и объяснение ранжирования («Почему здесь?»)
+![Панель адаптации и разбивка баллов](docs/screenshots/02-desktop-adaptation.png)
+
+### Развлекательный блок (установка дня, гороскоп, Таро и кубик D6)
+![Развлекательный блок](docs/screenshots/04-entertainment.png)
+
+### Адаптивная мобильная версия (390×844)
+![Мобильная версия](docs/screenshots/03-mobile-view.png)
+
+---
+
 ## Документация и история работы с AI
 
 - Техническое руководство (в стиле **ASD-STE100**, на русском): [docs/TECHNICAL_MANUAL_RU.md](docs/TECHNICAL_MANUAL_RU.md).
